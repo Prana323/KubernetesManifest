@@ -29,6 +29,7 @@ Full concepts: https://developer.harness.io/docs/continuous-delivery/get-started
 
 Ask the human before starting:
 
+- Ask for access to the code repo to determine deployment type. 
 - Where do they deploy: Kubernetes, ECS, serverless, or something else? (Kubernetes is the primary onboarding path.)
 - Do they have a cluster and kubectl access to it?
 - If not, provide a sandbox cluster to user.
