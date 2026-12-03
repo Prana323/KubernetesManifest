@@ -4,7 +4,7 @@ Use this guide to help a human understand, set up, or troubleshoot their first d
 
 If you are running inside the Harness onboarding flow, the human is already signed in and has an account, organization, and project. Do not ask them to create these again.
 
-## What Harness CD is
+## What is Harness CD?
 
 Harness CD is a managed deployment platform. You describe what to deploy (a service), where to deploy it (an environment and infrastructure), and how to roll it out (a pipeline with a deployment strategy). A delegate, a lightweight worker running inside the human's own infrastructure, executes the deployment, so Harness never needs direct network access to their clusters.
 
