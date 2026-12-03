@@ -40,18 +40,19 @@ Ask the human before starting:
 
 Walk the human through this sequence. Steps 2 onward map to cards in the onboarding flow:
 
-1. **Install the Harness CLI and create a token.**
+1.**Create a Harness Account if user does not have time 
+2. **Install the Harness CLI and create a token.**
    - Download the CLI. Direct the human to the Harness CLI install page (https://developer.harness.io/docs/platform/automation/cli/install) and have them pick the download for their OS and architecture. Do not guess the download URL or version; use what that page lists. Afterwards, confirm it works by running `harness --version` in a terminal.
    - Create a token. In the Harness UI, open the profile menu → My Profile → API Keys. Create an API key if they have none, then add a Token under it. Set a name and an expiry. Prefer a short expiry for a first run.
    - Copy the token immediately. Harness shows it only once. Have the human store it in their password manager or paste it straight into the terminal. Never ask them to paste it into chat.
    - Log in. Have the human authenticate the CLI with the token and their account ID (both visible in the UI). Follow the login steps on the CLI page. If the token is passed through an environment variable or an interactive prompt, prefer that over a command-line argument so it stays out of shell history.
    - Verify. Ask the human to run one read-only CLI command from the docs and confirm it succeeds before moving on.
-2. **Connect your cluster.** Install a delegate in the target cluster using the command or manifest the UI generates, then wait for it to show as connected. Do not invent the install command; use the one the UI provides.
-3. **Add your service.** Pick the artifact source and manifest location, creating a connector to the Git repo or registry if needed.
-4. **Choose an environment and infrastructure.** Name the environment (dev is a good first choice) and select the cluster connector and namespace.
-5. **Apply a strategy.** Choose a deployment strategy. Recommend Rolling for a first deployment; explain Blue-Green and Canary only if asked.
-6. **Review and run.** Show the generated pipeline, then run it and open the execution view.
-7. **Confirm success.** The execution should finish green and the service should show running instances. Offer next steps: add a trigger, add an approval step, promote to a second environment.
+3. **Connect your cluster.** Install a delegate in the target cluster using the command or manifest the UI generates, then wait for it to show as connected. Do not invent the install command; use the one the UI provides.
+4. **Add your service.** Pick the artifact source and manifest location, creating a connector to the Git repo or registry if needed.
+5. **Choose an environment and infrastructure.** Name the environment (dev is a good first choice) and select the cluster connector and namespace.
+6. **Apply a strategy.** Choose a deployment strategy. Recommend Rolling for a first deployment; explain Blue-Green and Canary only if asked.
+7. **Review and run.** Show the generated pipeline, then run it and open the execution view.
+8. **Confirm success.** The execution should finish green and the service should show running instances. Offer next steps: add a trigger, add an approval step, promote to a second environment.
 
 ## Diagnosis recipes
 
